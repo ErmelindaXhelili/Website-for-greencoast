@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color:#004C51;
+font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    background-color: #F5F0F0;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+left: 0;
+width: 100%;
+}
+
+nav{
+    width: 70%;
+display: flex;
+justify-content: space-evenly;
+
+}
+nav a{
+    text-decoration: none;
+    
+}
+
+a:hover{
+   color: #027f87ac;
+    
+}
+
+.slider{
+    background-image: url(Green-Coast-Hotel-GRI-Award-2.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+   animation: slide 10s step-end infinite;
+    
+}
+
+@keyframes slide{
+20% {
+background-image: url(303-Plot-G8-08.jpg);
+    
+}
+40% {
+background-image: url(elion-jashari-X9wMvjjxGlg-unsplash.jpg);
+    
+}
+
+50% {
+background-image: url(destinatiopn-home-slider.jpg);
+    
+}
+70% {
+background-image: url(destinatiopn-home-slider.jpg);
+    
+}
+90% {
+background-image: url(elion-jashari-X9wMvjjxGlg-unsplash.jpg);
+    
+}
+
+
+}
+
+.about{
+    padding: 150px 400px;
+    text-align: center;
+    
+}
+.about p{
+ animation: shfaq 3s linear 1;
+}
+
+@keyframes shfaq {
+    from{
+        opacity: 0.1;
+        margin-left: 300px;
+    }
+to {
+    opacity: 1;
+    margin-left: 0;
+    }
+    }
+
+.about h1, .about h3 , .investitor h3{
+    padding: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 35px;
+    
+}
+.about a , .tekst a{
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 30px;
+    
+}
+.unique{
+    background-image: url(elion-jashari-X9wMvjjxGlg-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    
+}
+.tekst{
+background-color: rgba(255, 255, 255, 0.863);
+width: 40%;
+padding: 130px 50px;
+margin-left: 60%;
+    
+}
+.tekst h2{
+    font-size: 35px;
+    margin-bottom: 25px;
+     animation: shiko 4s linear 1;
+    
+}
+
+@keyframes fade {
+
+    from {
+         opacity: 0.2;
+
+    }
+    to {
+ opacity: 1;
+   
+    }
+  }
+
+
+.aboutgreen {
+    background-image: url(303-Plot-G8-08.jpg);
+    margin: 30px 0px;
+    
+}
+.aboutgreen .tekst{
+    margin-left: 0;
+    
+}
+.leisure {
+background-image: url(shutterstock_2174300255.jpg);
+
+    
+}
+.investitor{
+  padding: 10px 300px;
+    text-align: center;
+
+    
+}
+footer{
+    background-color: #F5F0F0;
+    padding: 40px 70px;
+    
+}
+footer div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+margin-bottom: 30px;
+    
+}
+
+footer ul{
+    list-style: none;
+
+}
+.butona{
+
+    position: fixed;
+    z-index: 100;
+    top: 400px;
+    right: 0;
+
+    
+}
+.butona button{
+    display: block;
+    width: 150px;
+    padding: 8px 12px;
+margin-bottom: 5px;
+
+
+}
